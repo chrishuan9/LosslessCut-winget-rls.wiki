@@ -1,0 +1,3 @@
+Welcome to the LosslessCut-winget-rls wiki!
+
+This repository automatically repackages the `7z` file into a `zip` file since win-get is not able to handle 7z files for installation. The Wiki provides the necessary instructions to create a new winget manifest so it can be merged into the [winget community packages repository](https://github.com/microsoft/winget-pkgs/tree/master/manifests/c/ch/LosslessCut)
